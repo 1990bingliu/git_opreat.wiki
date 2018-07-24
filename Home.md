@@ -10,4 +10,17 @@ $ git merge //合并代码
 $ git reset --hard
 $ git pull
 ```
-3. 进入某个分支 `$ git chekout tag_name` ，并把hard指向该分支
+3. 进入某个分支 `$ git checkout tag_name` ，并把hard指向该分支(返回主分支`$ git checkout master`)
+4. 查看分支 `$git branch` 查看所有分支 `git branch --all`
+5. 良好的git 开发习惯:
+* step.1 创建分支 `$ git branch branch_name`
+* step.2 开始开发代码
+* step.3 合并到主分支
+```
+$ git add file_name //增加到缓存区
+$ git commit -m 'some msg'  //提交代码
+$ git checkout master //切换分支
+$ git merage //合并当前
+$ git branch -d branch_name  //删除分支
+$ git branch //再次查看一下分支
+```
