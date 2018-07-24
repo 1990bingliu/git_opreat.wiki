@@ -10,3 +10,4 @@ $ git merge //合并代码
 $ git reset --hard
 $ git pull
 ```
+3. 进入某个分支 `$ git chekout tag_name` ，并把hard指向该分支
