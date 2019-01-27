@@ -10,3 +10,9 @@
 `git config user.name`
 
 `git config user.email`
+
+### 修改全局的用户
+
+git config --global user.name "xxx"
+
+git config --global user.email "xxx"
