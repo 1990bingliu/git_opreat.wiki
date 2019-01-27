@@ -13,6 +13,6 @@
 
 ### 修改全局的用户
 
-git config --global user.name "xxx"
+`git config --global user.name "xxx"`
 
-git config --global user.email "xxx"
+`git config --global user.email "xxx"`
