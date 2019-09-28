@@ -13,7 +13,7 @@ git show v1.4 //查看指定tag
 ```
 git tag tagName c347a3b3ad　　　　//在某个commit 上打tagName,一般tagName为版本号
 
-git push origin test_tag　　　　 //本地tag推送到线上
+git push origin tagName　　　　 //本地tag推送到线上
 git push origin --tags          //本地所有tags推上去
 
 git tag -d tagName　　　　　　　　//本地删除tagName
