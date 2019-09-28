@@ -1,8 +1,11 @@
 ## tag标签操作
 
 ```
-git tag　　//查看tag
+git tag　　//所有tag 列表
+git tag -l 'v1.*' //通配查看列表
 git tag -a v1.4 -m 'my version 1.4' // 当前版本中,创建一个有注解的标签
+
+git show v1.4 //查看指定tag
 ```
 
 ```
