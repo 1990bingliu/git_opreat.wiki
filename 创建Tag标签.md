@@ -15,7 +15,10 @@ git tag tagName c347a3b3ad　　　　//在某个commit 上打tagName,一般tagN
 
 git push origin tagName　　　　 //本地tag推送到线上
 git push origin --tags          //本地所有tags推上去
+```
 
+#### 删除远程标签
+```
 git tag -d tagName　　　　　　　　//本地删除tagName
 git push origin :refs/tags/tagName　　　　//本地tag删除了，再执行该句，删除线上tag
 ```
